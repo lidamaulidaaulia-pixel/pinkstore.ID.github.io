@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beranda | pinkstore.ID</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff0f6;
+      margin: 0;
+      color: #333;
+    }
+    header {
+      background-color: #cc3377;
+      padding: 20px;
+      color: white;
+      text-align: center;
+      font-weight: 900;
+      font-size: 2.4rem;
+      letter-spacing: 1.1px;
+      box-shadow: 0 2px 8px rgba(204, 51, 119, 0.7);
+    }
+    nav {
+      background-color: #ffb3cc;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px 0;
+      font-weight: 700;
+      font-size: 1.1rem;
+      box-shadow: 0 2px 6px rgba(204, 51, 119, 0.3);
+    }
+    nav a {
+      color: #800040;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+    }
+    nav a:hover,
+    nav a:focus {
+      background-color: #ff99cc;
+      color: #4c004d;
+      outline: none;
+    }
+    main {
+      max-width: 1200px;
+      margin: 30px auto 60px;
+      padding: 0 20px;
+    }
+    .welcome {
+      text-align: center;
+      margin-bottom: 50px;
+      color: #cc3377;
+    }
+    .welcome h2 {
+      font-weight: 800;
+      font-size: 2.2rem;
+      margin-bottom: 16px;
+    }
+    .welcome p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill,minmax(260px,1fr));
+      gap: 28px;
+    }
+    .product-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 18px rgba(204, 51, 119, 0.2);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 30px rgba(204, 51, 119, 0.35);
+    }
+    .product-image {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-bottom: 3px solid #ff99cc;
+    }
+    .product-info {
+      padding: 18px 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .product-name {
+      font-weight: 700;
+      color: #cc3377;
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+    .product-category {
+      font-size: 0.9rem;
+      color: #800040;
+      margin-bottom: 14px;
+      font-style: italic;
+    }
+    .product-price {
+      font-weight: 800;
+      font-size: 1.3rem;
+      color: #ff66b3;
+      align-self: flex-start;
+    }
+    footer {
+      background-color: #cc3377;
+      color: white;
+      text-align: center;
+      padding: 16px 0;
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 -2px 8px rgba(204, 51, 119, 0.7);
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+      left: 0;
+    }
+    @media(max-width: 768px) {
+      nav {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+      .products-grid {
+        grid-template-columns: repeat(auto-fill,minmax(180px,1fr));
+        gap: 20px;
+      }
+      .product-image {
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  pinkstore.ID
+</header>
+
+<nav>
+  <a href="index.html">Beranda</a>
+  <a href="pakaian.html">Pakaian</a>
+  <a href="kosmetik.html">Kosmetik</a>
+  <a href="skincare.html">Skincare</a>
+  <a href="aksesoris.html">Aksesoris</a>
+  <a href="form-pemesanan.html">Form Pemesanan</a>
+</nav>
+
+<main>
+  <section class="welcome" aria-label="Sambutan">
+    <h2>Selamat Datang di pinkstore.ID</h2>
+    <p>Toko online produk wanita dengan koleksi pakaian, kosmetik, skincare, dan aksesoris pilihan. Temukan produk berkualitas dengan harga terbaik dan layanan terbaik dari kami.</p>
+  </section>
+
+  <section aria-label="Daftar produk terbaru">
+    <h2 style="text-align:center; color:#cc3377; margin-bottom:30px;">Produk Kami</h2>
+    <div class="products-grid">
+      
+      <article class="product-card" tabindex="0">
+        <img class="blouse pink" src="blouse pink.jpeg" alt="Blouse Pink Elegan" />
+        <div class="product-info">
+          <div class="product-name">Blouse Pink Elegan</div>
+          <div class="product-category">Pakaian</div>
+          <div class="product-price">Rp150,000</div>
+        </div>
+      </article>
+
+      <article class="product-card" tabindex="0">
+        <img class="product-image" src="foundation.jpeg" alt="Foundation dengan shade yang berbeda beda " />
+        <div class="product-info">
+          <div class="product-name">Foundation dengan shade menyesuaikan kulitmu </div>
+          <div class="product-category">Kosmetik</div>
+          <div class="product-price">Rp75,000</div>
+        </div>
+      </article>
+
+      <article class="product-card" tabindex="0">
+        <img class="product-image" src="masker g2g.jpg" alt="Face mask berbagai varian" />
+        <div class="product-info">
+          <div class="product-name">Face mask berbagai varian</div>
+          <div class="product-category">Skincare</div>
+          <div class="product-price">Rp40,000</div>
+        </div>
+      </article>
+
+      <article class="product-card" tabindex="0">
+        <img class="product-image" src="jedai kamboja.jpeg" alt="jepit rambut cantik" />
+        <div class="product-info">
+          <div class="product-name">All jepit rambut kamboja </div>
+          <div class="product-category">Aksesoris</div>
+          <div class="product-price">Rp 6,000</div>
+        </div>
+      </article>
+
+      <article class="product-card" tabindex="0">
+        <img class="product-image" src="dress pink.jpeg" alt="dress pink kekinian" />
+        <div class="product-info">
+          <div class="product-name">dress pink kekinian</div>
+          <div class="product-category">Pakaian</div>
+          <div class="product-price">Rp250,000</div>
+        </div>
+      </article>
+
+      <article class="product-card" tabindex="0">
+        <img class="product-image" src="eyeshadow.jpeg" alt="eyeshadow Pallete" />
+        <div class="product-info">
+          <div class="product-name">Eye Shadow Pallete</div>
+          <div class="product-category">Kosmetik</div>
+          <div class="product-price">Rp90,000</div>
+        </div>
+      </article>
+
+      <article class="product-card" tabindex="0">
+        <img class="product-image" src="night day.jpeg" alt="night cream skincare" />
+        <div class="product-info">
+          <div class="product-name">paket day & night cream moisturizer skincare</div>
+          <div class="product-category">Skincare</div>
+          <div class="product-price">Rp110,000</div>
+        </div>
+      </article>
+
+      <article class="product-card" tabindex="0">
+        <img class="product-image" src="pashmina.jpeg" alt="pashmina kaos jersey" />
+        <div class="product-info">
+          <div class="product-name">pashmina kaos jersey</div>
+          <div class="product-category">Pakaian</div>
+          <div class="product-price">Rp25,000</div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 pinkstore.ID - Semua hak cipta dilindungi.
+</footer>
+
+</body>
+</html>
